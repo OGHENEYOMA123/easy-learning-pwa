@@ -1,0 +1,21 @@
+{
+  "name": "Easy Learning",
+  "short_name": "EasyLearn",
+  "start_url": "https://easy-learning23.blogspot.com/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff6a00",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmuDTBWQZkCo7qJ7w0uDuc9xQPattzghQ1qxTzqMUyHPVOYy9MFbFLI5dwuQPYIwk24Dvq3blTIoJrewcT7AzptPKs8zgek1hmcX-r7IPWw_4gq0t03dzZEMyADaL_8Qvs99K1UjyQFvovZhxjfTkKLd5_64ajrE6f-RteozS4tLBUhhhXad1xoOeSreo/s320/ChatGPT%20Image%20May%207,%202026,%2012_01_31%20PM.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmuDTBWQZkCo7qJ7w0uDuc9xQPattzghQ1qxTzqMUyHPVOYy9MFbFLI5dwuQPYIwk24Dvq3blTIoJrewcT7AzptPKs8zgek1hmcX-r7IPWw_4gq0t03dzZEMyADaL_8Qvs99K1UjyQFvovZhxjfTkKLd5_64ajrE6f-RteozS4tLBUhhhXad1xoOeSreo/s320/ChatGPT%20Image%20May%207,%202026,%2012_01_31%20PM.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
